@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap 5 Toasts Demo</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      padding: 2rem;
+    }
+    section {
+      margin-bottom: 3rem;
+      padding: 1rem;
+      border: 1px solid #dee2e6;
+      border-radius: 0.5rem;
+    }
+    section h3 {
+      margin-bottom: 1rem;
+    }
+    section .example {
+      padding: 1rem 0;
+    }
+    .toast-container {
+      max-width: 350px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1 class="mb-4">Bootstrap 5 Toasts Demo</h1>
+
+  <!-- Basic Toast Section -->
+  <section>
+    <h3>Basic Toast</h3>
+    <p>Basic toast structure with header, body, and close button.</p>
+    <div class="example">
+      <div class="toast show" role="alert" aria-live="assertive" aria-atomic="true">
+        <div class="toast-header">
+          <img src="https://via.placeholder.com/20" class="rounded me-2" alt="...">
+          <strong class="me-auto">Bootstrap</strong>
+          <small>11 mins ago</small>
+          <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+        </div>
+        <div class="toast-body">
+          Hello, world! This is a toast message.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Live Toast Section -->
+  <section>
+    <h3>Live Toast</h3>
+    <p>Click the button to show a toast dynamically.</p>
+    <div class="example">
+      <button type="button" class="btn btn-primary mb-2" id="liveToastBtn">Show live toast</button>
+
+      <div class="position-fixed bottom-0 end-0 p-3" style="z-index: 11">
+        <div id="liveToast" class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+          <div class="toast-header">
+            <img src="https://via.placeholder.com/20" class="rounded me-2" alt="...">
+            <strong class="me-auto">Bootstrap</strong>
+            <small>11 mins ago</small>
+            <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+          </div>
+          <div class="toast-body">
+            Hello, world! This is a live toast message.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Translucent Toast Section -->
+  <section>
+    <h3>Translucent Toast</h3>
+    <p>Slightly translucent toast for blending with content below.</p>
+    <div class="example">
+      <div class="toast show" role="alert" aria-live="assertive" aria-atomic="true">
+        <div class="toast-header">
+          <img src="https://via.placeholder.com/20" class="rounded me-2" alt="...">
+          <strong class="me-auto">Bootstrap</strong>
+          <small class="text-muted">11 mins ago</small>
+          <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+        </div>
+        <div class="toast-body">
+          Hello, world! This is a translucent toast.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stacking Toasts Section -->
+  <section>
+    <h3>Stacking Toasts</h3>
+    <p>Multiple toasts can stack vertically inside a toast container.</p>
+    <div class="example toast-container">
+      <div class="toast show" role="alert" aria-live="assertive" aria-atomic="true">
+        <div class="toast-header">
+          <img src="https://via.placeholder.com/20" class="rounded me-2" alt="...">
+          <strong class="me-auto">Bootstrap</strong>
+          <small class="text-muted">just now</small>
+          <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+        </div>
+        <div class="toast-body">See? Just like this.</div>
+      </div>
+      <div class="toast show mt-2" role="alert" aria-live="assertive" aria-atomic="true">
+        <div class="toast-header">
+          <img src="https://via.placeholder.com/20" class="rounded me-2" alt="...">
+          <strong class="me-auto">Bootstrap</strong>
+          <small class="text-muted">2 seconds ago</small>
+          <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+        </div>
+        <div class="toast-body">Heads up, toasts will stack automatically.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Custom Content Toast Section -->
+  <section>
+    <h3>Custom Content Toast</h3>
+    <p>Remove header, add your own layout, or add buttons inside the toast.</p>
+    <div class="example">
+      <div class="toast align-items-center show" role="alert" aria-live="assertive" aria-atomic="true">
+        <div class="d-flex">
+          <div class="toast-body">
+            Hello, world! This is a custom toast message.
+          </div>
+          <button type="button" class="btn-close me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+        </div>
+      </div>
+
+      <div class="toast show mt-2" role="alert" aria-live="assertive" aria-atomic="true">
+        <div class="toast-body">
+          Hello, world! This is another custom toast with action buttons.
+          <div class="mt-2 pt-2 border-top">
+            <button type="button" class="btn btn-primary btn-sm">Take action</button>
+            <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="toast">Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Color Scheme Toast Section -->
+  <section>
+    <h3>Toast with Color Scheme</h3>
+    <p>Use background and text utilities to style the toast.</p>
+    <div class="example">
+      <div class="toast align-items-center text-white bg-primary border-0 show" role="alert" aria-live="assertive" aria-atomic="true">
+        <div class="d-flex">
+          <div class="toast-body">Hello, world! This is a primary colored toast.</div>
+          <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Live Toast JS
+    var toastTrigger = document.getElementById('liveToastBtn')
+    var toastLiveExample = document.getElementById('liveToast')
+    if (toastTrigger) {
+      toastTrigger.addEventListener('click', function () {
+        var toast = new bootstrap.Toast(toastLiveExample)
+        toast.show()
+      })
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Offcanvas Examples - Long Content</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="p-4">
+
+  <h2 class="mb-4">Bootstrap Offcanvas – All Examples</h2>
+
+
+  <!-- ------------------------------------------------------ -->
+  <!-- 1. DEFAULT OFFCANVAS -->
+  <!-- ------------------------------------------------------ -->
+  <h3>1. Default Offcanvas</h3>
+
+  <a class="btn btn-primary" data-bs-toggle="offcanvas" href="#offcanvasExample" role="button">
+    Open Default Offcanvas
+  </a>
+
+  <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasExample">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title">Default Offcanvas</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body">
+
+      <p><b>Scroll test content:</b></p>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque gravida...</p>
+
+      <!-- LONG CONTENT -->
+      <ul>
+        <li>Item 1 - Long content goes here</li>
+        <li>Item 2 - More scrolling content here</li>
+        <li>Item 3 - Lorem ipsum dolor sit amet</li>
+        <li>Item 4 - Lorem ipsum dolor sit amet</li>
+        <li>Item 5 - Lorem ipsum dolor sit amet</li>
+        <li>Item 6 - Lorem ipsum dolor sit amet</li>
+        <li>Item 7 - Lorem ipsum dolor sit amet</li>
+        <li>Item 8 - Lorem ipsum dolor sit amet</li>
+        <li>Item 9 - Lorem ipsum dolor sit amet</li>
+        <li>Item 10 - Lorem ipsum dolor sit amet</li>
+        <li>Item 11 - Lorem ipsum dolor sit amet</li>
+        <li>Item 12 - Lorem ipsum dolor sit amet</li>
+        <li>Item 13 - Lorem ipsum dolor sit amet</li>
+        <li>Item 14 - Lorem ipsum dolor sit amet</li>
+        <li>Item 15 - Lorem ipsum dolor sit amet</li>
+      </ul>
+
+      <p>More content repeated to force scrolling…</p>
+      <p>Lorem ipsum dolor sit amet...</p>
+      <p>Lorem ipsum dolor sit amet...</p>
+      <p>Lorem ipsum dolor sit amet...</p>
+      <p>Lorem ipsum dolor sit amet...</p>
+    </div>
+  </div>
+
+
+  <hr class="my-5">
+
+  <!-- ------------------------------------------------------ -->
+  <!-- 2. PLACEMENT EXAMPLES -->
+  <!-- ------------------------------------------------------ -->
+  <h3>2. Placement Examples</h3>
+
+  <button class="btn btn-primary mb-2" data-bs-toggle="offcanvas" data-bs-target="#offcanvasTop">
+    Top
+  </button>
+  <button class="btn btn-primary mb-2" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight">
+    Right
+  </button>
+  <button class="btn btn-primary mb-2" data-bs-toggle="offcanvas" data-bs-target="#offcanvasBottom">
+    Bottom
+  </button>
+
+  <!-- TOP -->
+  <div class="offcanvas offcanvas-top" tabindex="-1" id="offcanvasTop">
+    <div class="offcanvas-header">
+      <h5>Offcanvas Top</h5>
+      <button class="btn-close" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body">
+
+      <p><b>Top Offcanvas Long Content:</b></p>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit...</p>
+
+      <!-- REPEAT PARAGRAPHS -->
+      <p>Paragraph 1 Lorem ipsum dolor sit amet...</p>
+      <p>Paragraph 2 Lorem ipsum dolor sit amet...</p>
+      <p>Paragraph 3 Lorem ipsum dolor sit amet...</p>
+      <p>Paragraph 4 Lorem ipsum dolor sit amet...</p>
+      <p>Paragraph 5 Lorem ipsum dolor sit amet...</p>
+      <p>Paragraph 6 Lorem ipsum dolor sit amet...</p>
+      <p>Paragraph 7 Lorem ipsum dolor sit amet...</p>
+      <p>Paragraph 8 Lorem ipsum dolor sit amet...</p>
+
+    </div>
+  </div>
+
+  <!-- RIGHT -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasRight">
+    <div class="offcanvas-header">
+      <h5>Offcanvas Right</h5>
+      <button class="btn-close" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body">
+
+      <h6>Right Side Long Content Test</h6>
+      <p>Lorem ipsum dolor sit amet...</p>
+
+      <!-- LONG LIST -->
+      <ul>
+        <li>Menu Item A</li>
+        <li>Menu Item B</li>
+        <li>Menu Item C</li>
+        <li>Menu Item D</li>
+        <li>Menu Item E</li>
+        <li>Menu Item F</li>
+        <li>Menu Item G</li>
+        <li>Menu Item H</li>
+        <li>Menu Item I</li>
+        <li>Menu Item J</li>
+        <li>Menu Item K</li>
+        <li>Menu Item L</li>
+      </ul>
+
+      <p>More paragraphs...</p>
+      <p>Lorem ipsum dolor sit amet...</p>
+      <p>Lorem ipsum dolor sit amet...</p>
+    </div>
+  </div>
+
+  <!-- BOTTOM -->
+  <div class="offcanvas offcanvas-bottom" tabindex="-1" id="offcanvasBottom">
+    <div class="offcanvas-header">
+      <h5>Offcanvas Bottom</h5>
+      <button class="btn-close" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body">
+
+      <h6>Bottom Offcanvas Test Content</h6>
+      <p>Lorem ipsum dolor sit amet...</p>
+
+      <!-- MULTI PARAGRAPHS -->
+      <p>Testing scroll 1</p>
+      <p>Testing scroll 2</p>
+      <p>Testing scroll 3</p>
+      <p>Testing scroll 4</p>
+      <p>Testing scroll 5</p>
+      <p>Testing scroll 6</p>
+      <p>Testing scroll 7</p>
+      <p>Testing scroll 8</p>
+
+    </div>
+  </div>
+
+
+  <hr class="my-5">
+
+  <!-- ------------------------------------------------------ -->
+  <!-- 3. BACKDROP + SCROLL OPTIONS -->
+  <!-- ------------------------------------------------------ -->
+  <h3>3. Backdrop & Scrolling Options</h3>
+
+  <button class="btn btn-primary mb-2" data-bs-toggle="offcanvas" data-bs-target="#offcanvasScrolling">
+    Scrollable Offcanvas
+  </button>
+
+  <button class="btn btn-primary mb-2" data-bs-toggle="offcanvas" data-bs-target="#offcanvasWithBackdrop">
+    Backdrop On
+  </button>
+
+  <button class="btn btn-primary mb-2" data-bs-toggle="offcanvas" data-bs-target="#offcanvasWithBoth">
+    Scroll + Backdrop
+  </button>
+
+  <!-- SCROLLING -->
+  <div class="offcanvas offcanvas-start" data-bs-scroll="true" data-bs-backdrop="false" id="offcanvasScrolling">
+    <div class="offcanvas-header">
+      <h5>Scrolling Enabled</h5>
+      <button class="btn-close" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body">
+
+      <h6>Scrollable Content Test</h6>
+      <p>Lorem ipsum dolor sit amet...</p>
+      <p>More content...</p>
+
+      <!-- REPEATED CONTENT -->
+      <p>Scroll 1</p><p>Scroll 2</p><p>Scroll 3</p><p>Scroll 4</p><p>Scroll 5</p>
+      <p>Scroll 6</p><p>Scroll 7</p><p>Scroll 8</p><p>Scroll 9</p><p>Scroll 10</p>
+      <p>Scroll 11</p><p>Scroll 12</p><p>Scroll 13</p><p>Scroll 14</p>
+
+    </div>
+  </div>
+
+  <!-- BACKDROP -->
+  <div class="offcanvas offcanvas-start" id="offcanvasWithBackdrop">
+    <div class="offcanvas-header">
+      <h5>With Backdrop</h5>
+      <button class="btn-close" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body">
+
+      <h6>Backdrop Testing Content</h6>
+
+      <p>Lorem ipsum dolor sit amet...</p>
+      <p>More content for scroll test...</p>
+      <p>line 1</p>
+      <p>line 2</p>
+      <p>line 3</p>
+      <p>line 4</p>
+      <p>line 5</p>
+      <p>line 6</p>
+      <p>line 7</p>
+      <p>line 8</p>
+
+    </div>
+  </div>
+
+  <!-- BOTH OPTIONS -->
+  <div class="offcanvas offcanvas-start" data-bs-scroll="true" id="offcanvasWithBoth">
+    <div class="offcanvas-header">
+      <h5>Scroll + Backdrop Test</h5>
+      <button class="btn-close" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body">
+
+      <p>Testing scroll + backdrop…</p>
+
+      <p>Scroll item 1</p>
+      <p>Scroll item 2</p>
+      <p>Scroll item 3</p>
+      <p>Scroll item 4</p>
+      <p>Scroll item 5</p>
+      <p>Scroll item 6</p>
+      <p>Scroll item 7</p>
+      <p>Scroll item 8</p>
+      <p>Scroll item 9</p>
+      <p>Scroll item 10</p>
+
+    </div>
+  </div>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

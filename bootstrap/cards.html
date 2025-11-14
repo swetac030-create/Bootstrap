@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap 5.1.3 - Card Examples</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- 1. Basic Card -->
+<section>
+  <div class="container my-4">
+    <h2>1. Basic Card</h2>
+    <div class="card">
+      <div class="card-body">
+        This is a basic card with simple text.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. Card Body -->
+<section>
+  <div class="container my-4">
+    <h2>2. Card Body</h2>
+    <div class="card">
+      <div class="card-body">
+        <h5 class="card-title">Card Body Title</h5>
+        <p class="card-text">This is a card body with title and text.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Card Title & Subtitle -->
+<section>
+  <div class="container my-4">
+    <h2>3. Card Title & Subtitle</h2>
+    <div class="card">
+      <div class="card-body">
+        <h5 class="card-title">Card Title</h5>
+        <h6 class="card-subtitle mb-2 text-muted">Card Subtitle</h6>
+        <p class="card-text">Some example text.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Card Text -->
+<section>
+  <div class="container my-4">
+    <h2>4. Card Text</h2>
+    <div class="card">
+      <div class="card-body">
+        <p class="card-text">This is an example of card text only.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Links & Buttons -->
+<section>
+  <div class="container my-4">
+    <h2>5. Links & Buttons</h2>
+    <div class="card">
+      <div class="card-body">
+        <h5 class="card-title">Card with Links</h5>
+        <p class="card-text">This card contains links and buttons.</p>
+        <a href="#" class="card-link btn btn-primary btn-sm">Card Link</a>
+        <a href="#" class="card-link btn btn-secondary btn-sm">Another Link</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. Images (top, bottom, overlays) -->
+<section>
+  <div class="container my-4">
+    <h2>6. Images (top, bottom, overlays)</h2>
+    <div class="row">
+      <div class="col-md-4 mb-3">
+        <h5>Image Top</h5>
+        <div class="card">
+          <img src="https://picsum.photos/300/150?random=1" class="card-img-top" alt="Image Top">
+          <div class="card-body">
+            <p class="card-text">Card with image on top.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <h5>Image Bottom</h5>
+        <div class="card">
+          <div class="card-body">
+            <p class="card-text">Card with image at bottom.</p>
+          </div>
+          <img src="https://picsum.photos/300/150?random=2" class="card-img-bottom" alt="Image Bottom">
+        </div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <h5>Image Overlay</h5>
+        <div class="card text-white">
+          <img src="https://picsum.photos/300/150?random=3" class="card-img" alt="Overlay Image">
+          <div class="card-img-overlay">
+            <h5 class="card-title">Overlay Title</h5>
+            <p class="card-text">Text on top of image using overlay.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Lists inside Card -->
+<section>
+  <div class="container my-4">
+    <h2>7. Lists inside Card</h2>
+    <div class="card">
+      <div class="card-header">Card Header</div>
+      <ul class="list-group list-group-flush">
+        <li class="list-group-item">Item 1</li>
+        <li class="list-group-item">Item 2</li>
+        <li class="list-group-item">Item 3</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 8. Header & Footer -->
+<section>
+  <div class="container my-4">
+    <h2>8. Header & Footer</h2>
+    <div class="card">
+      <div class="card-header">Card Header</div>
+      <div class="card-body">
+        Card content goes here.
+      </div>
+      <div class="card-footer text-muted">Card Footer</div>
+    </div>
+  </div>
+</section>
+
+<!-- 9. Quotes -->
+<section>
+  <div class="container my-4">
+    <h2>9. Quotes</h2>
+    <div class="card">
+      <div class="card-body">
+        <blockquote class="blockquote mb-0">
+          <p>A well-known quote goes here.</p>
+          <footer class="blockquote-footer">Someone famous in <cite title="Source Title">Source Title</cite></footer>
+        </blockquote>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 10. Horizontal Card (row/col) -->
+<section>
+  <div class="container my-4">
+    <h2>10. Horizontal Card (row/col)</h2>
+    <div class="card mb-3" style="max-width: 540px;">
+      <div class="row g-0">
+        <div class="col-md-4">
+          <img src="https://picsum.photos/150/150?random=4" class="img-fluid rounded-start" alt="Horizontal Image">
+        </div>
+        <div class="col-md-8">
+          <div class="card-body">
+            <h5 class="card-title">Horizontal Card</h5>
+            <p class="card-text">This is a horizontal card layout.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 11. Card groups / decks / columns -->
+<section>
+  <div class="container my-4">
+    <h2>11. Card Groups</h2>
+    <div class="card-group mb-3">
+      <div class="card">
+        <img src="https://picsum.photos/150/150?random=5" class="card-img-top" alt="Card 1">
+        <div class="card-body">
+          <h5 class="card-title">Card 1</h5>
+          <p class="card-text">Text for card 1.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://picsum.photos/150/150?random=6" class="card-img-top" alt="Card 2">
+        <div class="card-body">
+          <h5 class="card-title">Card 2</h5>
+          <p class="card-text">Text for card 2.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://picsum.photos/150/150?random=7" class="card-img-top" alt="Card 3">
+        <div class="card-body">
+          <h5 class="card-title">Card 3</h5>
+          <p class="card-text">Text for card 3.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 12. Sizing / width utilities -->
+<section>
+  <div class="container my-4">
+    <h2>12. Sizing / width utilities</h2>
+    <div class="card w-50 mb-2">
+      <div class="card-body">50% width card</div>
+    </div>
+    <div class="card w-75">
+      <div class="card-body">75% width card</div>
+    </div>
+  </div>
+</section>
+
+<!-- 13. Text alignment -->
+<section>
+  <div class="container my-4">
+    <h2>13. Text Alignment</h2>
+    <div class="card text-center mb-2">
+      <div class="card-body">Center aligned text</div>
+    </div>
+    <div class="card text-end mb-2">
+      <div class="card-body">Right aligned text</div>
+    </div>
+    <div class="card text-start">
+      <div class="card-body">Left aligned text</div>
+    </div>
+  </div>
+</section>
+
+<!-- 14. Background color / text color / border -->
+<section>
+  <div class="container my-4">
+    <h2>14. Background, text color & border</h2>
+    <div class="card bg-primary text-white mb-2">
+      <div class="card-body">Primary background</div>
+    </div>
+    <div class="card border-success mb-2">
+      <div class="card-body text-success">Success border</div>
+    </div>
+    <div class="card bg-light text-dark">
+      <div class="card-body">Light background</div>
+    </div>
+  </div>
+</section>
+
+<!-- 15. Utilities in cards (spacing, shadows, rounded) -->
+<section>
+  <div class="container my-4">
+    <h2>15. Utilities in Cards</h2>
+    <div class="card mb-2 p-3 shadow rounded">
+      Card with padding, shadow, and rounded corners
+    </div>
+    <div class="card mb-2 p-4 border rounded-0">
+      Card with padding and border, no rounded
+    </div>
+    <div class="card p-2 shadow-sm rounded-circle text-center">
+      Small shadow & rounded circle
+    </div>
+  </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
